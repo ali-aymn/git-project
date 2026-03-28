@@ -2,3 +2,4 @@ hello
 git is powerful
 feature branch
 edited from github
+new feature added locally
